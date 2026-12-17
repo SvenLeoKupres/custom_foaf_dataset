@@ -19,3 +19,6 @@ Kupres, S. L., Horvat, M., & Delimar, M. (2026). Assessing the importance of kno
 
 The dataset was completed as part of the article:
 Horvat, M., Kupres, S. L., & Delimar, M. (2026). Assessing Graph Data Serialization and Context Selection for Knowledge-Augmented Question Answering with Large Language Models. Applied Sciences, 16(19), 9919. https://doi.org/10.3390/app16199919
+
+
+This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) licence (CC BY-NC 4.0).
