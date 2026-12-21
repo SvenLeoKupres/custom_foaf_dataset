@@ -17,7 +17,8 @@ The experiments utilizing the LLM and these formats are grouped based on the uti
 Part of this dataset was created for the following article:
 Kupres, S. L., Horvat, M., & Delimar, M. (2026). Assessing the importance of knowledge graph formatting in improving LLM answer accuracy using data augmentation. In Proceedings of the 37th Central European Conference on Information and Intelligent Systems (CECIIS 2026) (pp. 205-214). Varaždin: University of Zagreb Faculty of Organization and Informatics.
 
-The dataset was completed as part of the article:
+
+The dataset was completed as part of the article, please cite:
 Horvat, M., Kupres, S. L., & Delimar, M. (2026). Assessing Graph Data Serialization and Context Selection for Knowledge-Augmented Question Answering with Large Language Models. Applied Sciences, 16(19), 9919. https://doi.org/10.3390/app16199919
 
 
